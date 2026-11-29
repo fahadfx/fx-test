@@ -1,8 +1,7 @@
 # My Cloud DevOps Journey
-
-I am learning Linux deeply with hands-on practice.
-I am learning Docker.
-I am learning Kubernetes.
+i have changed the entire code to be precised and optimised
+dont waste your time 
+use your time wisely
 I will become a DevOps Engineer.
 
 ## Linux Learning
@@ -17,4 +16,5 @@ Main branch update: DevOps roadmap
 PR conflict test: main line
 pr kdsjfdjfijdfkjfkjdkj
 PR conflict test: feature line
+
 
