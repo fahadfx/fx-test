@@ -1,20 +1,8 @@
-# My Cloud DevOps Journey
 
-I am learning Linux deeply with hands-on practice.
-I am learning Docker.
-I am learning Kubernetes.
-I will become a DevOps Engineer.
-
-## Linux Learning
-
-- Understanding Linux commands
-- Learning file permissions
-- Practising user management
-- Learning Linux networking
-Main branch update: DevOps roadmap
-- Learning Terraform and IaC
-- Learning Ansible and automation
-PR conflict test: main line
-pr kdsjfdjfijdfkjfkjdkj
-PR conflict test: feature line
-
+Use our fast SSL Checker to help you quickly diagnose problems with your SSL certificate installation. 
+You can verify the SSL certificate on your web server to 
+make sure it is correctly installed, valid, trusted and do
+esn't give any errors to any of your users. To use the SSL Checker
+, simply enter your server's public hostname (internal hostnames aren
+'t supported) in the box below 
+ If you need an SSL certificate, check out the SSL Wizard.
