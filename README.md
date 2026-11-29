@@ -1,31 +1,28 @@
-AWS assistant
-Scan active services across all regions: EC2, RDS, Lambda, ECS, EKS, ElastiCache, OpenSearch, DynamoDB, S3
-Quick test of key services in us-east-1
-Based on a comprehensive scan across all 18 enabled regions in your account — checking EC2, Lambda, RDS, S3, ECS, EKS, ElastiCache, OpenSearch, and DynamoDB — no active resources were found.
+I'm hiring! 🚀 SRE roles in Bengaluru and Kuala Lumpur
 
-Here's what was checked:
+My Platform Reliability Engineering team at Guidewire is growing, and I have multiple openings for SRE I, SRE II and SRE III, from early-career engineers to experienced engineers who can lead technical direction.
 
-Service	Scope	Result
-EC2	All 18 regions	0 instances
-Lambda	All 18 regions	0 functions
-RDS	All 18 regions	0 DB instances
-S3	Global	0 buckets
-ECS	All 18 regions	0 clusters
-EKS	All 18 regions	0 clusters
-ElastiCache	All 18 regions	0 clusters
-OpenSearch	All 18 regions	0 domains
-DynamoDB	All 18 regions	0 tables
-Your AWS account (825047614497) appears to have no deployed resources at this time. This could mean:
+📍 Bengaluru, India and Kuala Lumpur, Malaysia
 
-The account is newly created and hasn't had resources provisioned yet
-Resources may exist in other AWS accounts if you're part of an AWS Organization
-Resources may have been recently terminated or deleted
-If you believe resources should exist, you may want to verify you're looking at the correct AWS account, or check if resources are in a different account within your organization.
+What you'll work on:
+Keeping the Guidewire Cloud Platform reliable at scale: More than 540+ insurers in 40 countries, from new ventures to the largest and most complex in the world, run on Guidewire. 
+You'll build tools and services that engineer away toil, hands-off deployments, and self-healing systems that fix issues instead of paging you. You'll define SLOs that tell us how reliable each service needs to be, and use them to balance shipping new features against reliability work. You'll lead blameless incident reviews and turn the lessons into readiness checks that protect every service.
 
+Who we're looking for:
+🔹 Strong coders in Python, Go or Java who automate rather than repeat
+🔹 Hands-on with AWS, Kubernetes and Terraform, or eager to go deep
+🔹 Comfortable debugging distributed systems and working across teams
+🔹 Calm and methodical when production is on fire
 
+Why join us:
+✅  Your work keeps a platform that leading insurers depend on running
+✅  Engineering-first SRE, not just firefighting
+✅  A global team across APAC, EMEA and AMER
+✅  A culture that values learning and growth
 
-Launch an EC2 instance to get started
-Set up a serverless app with Lambda and API Gateway
-Check AWS Organizations for other accounts in your org
-View AWS Free Tier services available to use
+👉 Apply:
+SRE I – https://lnkd.in/dyVfEJa9
+SRE II – https://lnkd.in/du_ptqs7
+SRE III – https://lnkd.in/dt5dEGhR
 
+Interested, or know someone who'd be a great fit? Apply or DM our recruitment team Giriraj Jhala and Adib Ashraf . Shares help a lot 🙏.
